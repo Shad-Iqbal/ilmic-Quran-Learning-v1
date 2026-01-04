@@ -1,0 +1,7 @@
+{
+  "name": "Quran Porun: AI Tutor",
+  "description": "A gamified, trackable Arabic reading course based on the 'Quran Porun' method. Practice pronunciation with real-time AI feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
